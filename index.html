@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium blog card UI with responsive layout and hover effects.">
+<title>Blog Card UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>BLOG CARD UI UPGRADE</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="cards" aria-label="Basic and premium blog card examples">
+    <div class="card-column">
+      <h2>BASIC BLOG CARD</h2>
+      <article class="blog-card basic-card">
+        <div class="blog-image"><img src="images/basic-web-design.jpg" alt="Laptop displaying web design code on a desk"></div>
+        <div class="blog-content">
+          <span class="category basic-category"><span class="category-icon">▤</span> Web Design</span>
+          <h3>10 Essential Web Design Trends for 2026</h3>
+          <p class="description">Explore the top web design trends shaping 2026. From minimal layouts to bold typography, these trends will help you create modern, user-friendly websites.</p>
+          <div class="blog-footer">
+            <div class="blog-meta"><span>▢ Apr 16, 2026</span><span>◷ 5 min read</span></div>
+            <a class="basic-link" href="#article">Read More <span>→</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="card-column">
+      <h2>PREMIUM BLOG CARD</h2>
+      <article class="blog-card premium-card">
+        <div class="blog-image premium-image"><img src="images/premium-web-design.jpg" alt="Laptop displaying a colorful modern web design interface"></div>
+        <div class="blog-content premium-content">
+          <span class="category premium-category"><span class="category-icon">✦</span> Web Design</span>
+          <h3>10 Essential Web Design Trends for <span class="year">2026</span></h3>
+          <p class="description">Explore the top web design trends shaping 2026. From minimal layouts to bold typography, these trends will help you create modern, user-friendly websites.</p>
+          <div class="blog-footer">
+            <div class="blog-meta"><span>▢ Apr 16, 2026</span><span>◷ 5 min read</span></div>
+            <a class="read-more premium-link" href="#article">Read More <span class="arrow-circle">➜</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="code-panels" aria-label="HTML and CSS source previews">
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>HTML</b></header>
+      <pre><code>&lt;article class="blog-card premium-card"&gt;
+  &lt;div class="blog-image premium-image"&gt;
+    &lt;img src="blog-1.jpg"&gt;
+  &lt;/div&gt;
+  &lt;div class="blog-content premium-content"&gt;
+    &lt;span class="premium-category"&gt;
+      &lt;span class="category-icon"&gt;✦&lt;/span&gt;
+      Web Design
+    &lt;/span&gt;
+    &lt;h2&gt;10 Essential Web Design
+      Trends for &lt;span&gt;2026&lt;/span&gt;
+    &lt;/h2&gt;
+    &lt;p class="blog-description"&gt;...&lt;/p&gt;
+    &lt;div class="blog-footer"&gt;
+      &lt;div class="blog-meta"&gt;...&lt;/div&gt;
+      &lt;button class="read-more premium-link"&gt;
+        Read More
+        &lt;span class="arrow-circle"&gt;➜&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</code></pre>
+    </article>
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span><b>CSS</b></header>
+      <pre><code>.premium-card {
+  isolation: isolate;
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,.95);
+  background: linear-gradient(145deg,
+    rgba(255,255,255,.98),
+    rgba(255,255,255,.88));
+  box-shadow: 0 20px 55px rgba(106,87,218,.13),
+    0 5px 15px rgba(84,115,245,.10),
+    inset 0 1px 0 #fff;
+  transition: all .4s ease;
+}
+.premium-card:hover .premium-image img {
+  transform: scale(1.045) rotate(2deg);
+  filter: saturate(1.08);
+}
+.premium-image::after {
+  background: linear-gradient(135deg,
+    rgba(109,72,255,.13),
+    transparent 45%,
+    rgba(52,143,255,.12));
+}
+.premium-category {
+  padding: 7px 13px 7px 7px;
+  border-radius: 50px;
+  color: #4165d8;
+  background: linear-gradient(100deg,
+    #ede8ff, #e0f8ff, #e8f2ff);
+}</code></pre>
+    </article>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+</body>
+</html>
